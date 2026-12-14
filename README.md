@@ -4,10 +4,9 @@
 **Usuario de GitHub:** [@mgzambrano5718-byte](https://github.com/mgzambrano5718-byte)
 
 ## Proyectos incluidos
-* **clase10-mi-primer-backend:** Práctica de servidor básico con Node.js.
+* **proyecto-cine-retro:** Sitio web interactivo con secciones de cartelera, promociones y reservas desarrollado con HTML5, CSS3 y JavaScript.
 
 ## Instrucciones de ejecución
 1. Clonar el repositorio: `git clone https://github.com/mgzambrano5718-byte/dbp-si-2026-Zambrano_Gabriela.git`
-2. Entrar a la carpeta del proyecto: `cd zambrano/clase10-mi-primer-backend`
-3. Instalar dependencias: `npm install`
-4. Ejecutar el servidor: `node server.js`
+2. Entrar a la carpeta del proyecto: `cd zambrano/proyecto-cine-retro`
+3. Abrir el archivo `index.html` en cualquier navegador web.
